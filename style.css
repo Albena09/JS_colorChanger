@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+button {
+  width: 150px;
+  height: 50px;
+  margin: 10px;
+  border-radius: 5px;
+  border: none;
+}
+#violet {
+  background-color: #ee82ee;
+}
+#lightGreen {
+  background-color: #90ee90;
+}
+#lightBlue {
+  background-color: #3ca4d7;
+}
